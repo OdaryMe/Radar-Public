@@ -1,0 +1,11 @@
+wrangler.toml
+.wrangler/
+.dev.vars*
+.env*
+!.env.example
+__pycache__/
+*.py[cod]
+*.log
+node_modules/
+*.sqlite*
+*.db

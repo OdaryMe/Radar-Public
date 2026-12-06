@@ -1,0 +1,17 @@
+name = "radar-example"
+main = "worker.py"
+compatibility_date = "2026-11-29"
+compatibility_flags = ["python_workers", "disable_python_external_sdk"]
+workers_dev = true
+preview_urls = false
+
+[observability]
+enabled = false
+
+[triggers]
+crons = []
+
+[[d1_databases]]
+binding = "DB"
+database_name = "radar-example-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
